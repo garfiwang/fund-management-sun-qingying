@@ -7,11 +7,36 @@
   "inception_date": "2006-03-15",
   "dividend_frequency": "月配息",
   "latest_dividend_per_unit": 0.055,
-  "latest_nav": 10.93,
-  "latest_nav_date": "2026-11-24",
+  "latest_nav": 10.91,
+  "latest_nav_date": "2026-12-10",
   "subscription_price": 11.5,
   "subscription_date": "2026-06-29",
   "nav_30_days": [
+    {
+      "date": "2026/12/10",
+      "nav": 10.91,
+      "change": -0.23
+    },
+    {
+      "date": "2026/12/09",
+      "nav": 11.14,
+      "change": 0.05
+    },
+    {
+      "date": "2026/12/08",
+      "nav": 11.09,
+      "change": -0.04
+    },
+    {
+      "date": "2026/12/07",
+      "nav": 11.13,
+      "change": -0.12
+    },
+    {
+      "date": "2026/12/04",
+      "nav": 11.25,
+      "change": 0.06
+    },
     {
       "date": "2026/11/24",
       "nav": 10.93,

@@ -1,17 +1,27 @@
 {
-  "fund_code": "TW000T3866B0",
-  "fund_name": "野村全球金融收益基金-月配類型 - (配股數/配息)",
-  "isin": "TW000T3866B0",
+  "fund_code": "TW000T32G8B3",
+  "fund_name": "野村全球金融收益基金-月配類型 - (安達累積型代碼: BNTIG028 / TW000T32G8A5)",
+  "isin": "TW000T32G8B3",
   "currency": "TWD",
   "risk_level": "RR2",
   "inception_date": "2020-09-16",
-  "dividend_frequency": "月配息/配股",
+  "dividend_frequency": "月配息/累積型(BNTIG028)",
   "latest_dividend_per_unit": 0.048,
-  "latest_nav": 6.9892,
-  "latest_nav_date": "2026-11-24",
+  "latest_nav": 6.9625,
+  "latest_nav_date": "2026-12-10",
   "subscription_price": 7.1,
   "subscription_date": "2026-06-29",
   "nav_30_days": [
+    {
+      "date": "2026/12/10",
+      "nav": 6.9625,
+      "change": -0.0115
+    },
+    {
+      "date": "2026/12/02",
+      "nav": 6.9740,
+      "change": -0.0152
+    },
     {
       "date": "2026/11/24",
       "nav": 6.9892,

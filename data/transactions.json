@@ -2,6 +2,66 @@
   "client": "sun",
   "transactions": [
     {
+      "id": "FEE-6318-20261211-01",
+      "date": "2026-12-11",
+      "account_id": "6318",
+      "type": "扣款",
+      "item": "保單管理費/保單管理費之行政管理費",
+      "summary": "保險相關費用",
+      "currency": "TWD",
+      "amount": 100
+    },
+    {
+      "id": "FEE-6318-20261211-02",
+      "date": "2026-12-11",
+      "account_id": "6318",
+      "type": "扣款",
+      "item": "標的維護費/保單管理費/保單管理費之帳戶管理費",
+      "summary": "保險相關費用",
+      "currency": "TWD",
+      "amount": 959
+    },
+    {
+      "id": "FEE-6318-20261211-03",
+      "date": "2026-12-11",
+      "account_id": "6318",
+      "type": "扣款",
+      "item": "保險成本",
+      "summary": "保險相關費用",
+      "currency": "TWD",
+      "amount": 25
+    },
+    {
+      "id": "FEE-9318-20261201-01",
+      "date": "2026-12-01",
+      "account_id": "9318",
+      "type": "扣款",
+      "item": "保單管理費/保單管理費之行政管理費",
+      "summary": "保險相關費用",
+      "currency": "TWD",
+      "amount": 100
+    },
+    {
+      "id": "FEE-9318-20261201-02",
+      "date": "2026-12-01",
+      "account_id": "9318",
+      "type": "扣款",
+      "item": "標的維護費/保單管理費/保單管理費之帳戶管理費",
+      "summary": "保險相關費用",
+      "currency": "TWD",
+      "amount": 1868
+    },
+    {
+      "id": "FEE-9318-20261201-03",
+      "date": "2026-12-01",
+      "account_id": "9318",
+      "type": "扣款",
+      "item": "保險成本",
+      "summary": "保險相關費用",
+      "currency": "TWD",
+      "amount": 53
+    },
+    {
       "id": "FEE-2318-20261124-01",
       "date": "2026-11-24",
       "account_id": "2318",

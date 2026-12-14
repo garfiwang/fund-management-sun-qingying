@@ -21,8 +21,8 @@
   "dividend_frequency": "月配",
   "latest_dividend_per_unit": 0.072,
   "latest_dividend_yield": "0.84%",
-  "latest_nav": 7.59,
-  "latest_nav_date": "2026-11-24",
+  "latest_nav": 7.5,
+  "latest_nav_date": "2026-12-10",
   "subscription_price": 8.75,
   "subscription_date": "2026-06-29",
   "dividend_history_2026": [
@@ -100,6 +100,26 @@
     }
   ],
   "nav_30_days": [
+    {
+      "date": "2026/12/10",
+      "nav": 7.5,
+      "change": -0.12
+    },
+    {
+      "date": "2026/12/09",
+      "nav": 7.62,
+      "change": 0.07
+    },
+    {
+      "date": "2026/11/25",
+      "nav": 7.55,
+      "change": -0.04
+    },
+    {
+      "date": "2026/11/24",
+      "nav": 7.59,
+      "change": -0.68
+    },
     {
       "date": "2026/10/30",
       "nav": 8.27,

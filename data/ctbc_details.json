@@ -7,11 +7,41 @@
   "inception_date": "2021-09-28",
   "dividend_frequency": "月配息",
   "latest_dividend_per_unit": 0.11,
-  "latest_nav": 10.9495,
-  "latest_nav_date": "2026-11-23",
+  "latest_nav": 10.9234,
+  "latest_nav_date": "2026-12-09",
   "subscription_price": 12.5,
   "subscription_date": "2026-06-29",
   "nav_30_days": [
+    {
+      "date": "2026/12/10",
+      "nav": 10.6848,
+      "change": -0.2386
+    },
+    {
+      "date": "2026/12/09",
+      "nav": 10.9234,
+      "change": 0.0759
+    },
+    {
+      "date": "2026/12/08",
+      "nav": 10.8475,
+      "change": 0.0415
+    },
+    {
+      "date": "2026/12/03",
+      "nav": 11.1937,
+      "change": 0.0646
+    },
+    {
+      "date": "2026/12/02",
+      "nav": 11.1291,
+      "change": -0.039
+    },
+    {
+      "date": "2026/12/01",
+      "nav": 11.1681,
+      "change": 0.2186
+    },
     {
       "date": "2026/11/23",
       "nav": 10.9495,
