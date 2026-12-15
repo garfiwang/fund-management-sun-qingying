@@ -13,10 +13,10 @@ const fallbackData = {
               "policy_number": "000038039672318",
               "name": "帳戶1",
               "initial_amount": 2000000,
-              "current_balance": 1768573,
+              "current_balance": 1754929,
               "total_deductions": 28322,
               "total_dividends": 72420,
-              "valuation_date": "2026-12-11",
+              "valuation_date": "2026-12-15",
               "basic_sum_insured": 2800000,
               "life_death_benefit": 2727580,
               "start_date": "2026-05-22",
@@ -28,12 +28,12 @@ const fallbackData = {
                       "units": 233463.892778,
                       "avg_price": 6.7806,
                       "avg_dividend_cost": 6.5199,
-                      "latest_price": 6.2348,
-                      "price_date": "2026-12-09",
+                      "latest_price": 6.2087,
+                      "price_date": "2026-12-14",
                       "cost_amount": 1583025,
-                      "current_valuation": 1455601,
-                      "return_rate": -8.0494,
-                      "dividend_return_rate": -4.3728
+                      "current_valuation": 1449507,
+                      "return_rate": -8.4343,
+                      "dividend_return_rate": -4.7731
                   },
                   {
                       "target_code": "TCTPL003",
@@ -41,12 +41,12 @@ const fallbackData = {
                       "units": 2905.503053,
                       "avg_price": 62.5155,
                       "avg_dividend_cost": 62.5155,
-                      "latest_price": 49.7129,
-                      "price_date": "2026-12-11",
+                      "latest_price": 48.9214,
+                      "price_date": "2026-12-15",
                       "cost_amount": 181640,
-                      "current_valuation": 144441,
-                      "return_rate": -20.4795,
-                      "dividend_return_rate": -20.4795
+                      "current_valuation": 142141,
+                      "return_rate": -21.7458,
+                      "dividend_return_rate": -21.7458
                   },
                   {
                       "target_code": "BGTCB002",
@@ -54,12 +54,12 @@ const fallbackData = {
                       "units": 15428.423964,
                       "avg_price": 12.4001,
                       "avg_dividend_cost": 12.0687,
-                      "latest_price": 10.9234,
-                      "price_date": "2026-12-09",
+                      "latest_price": 10.5831,
+                      "price_date": "2026-12-14",
                       "cost_amount": 191314,
-                      "current_valuation": 168531,
-                      "return_rate": -11.9088,
-                      "dividend_return_rate": -9.4898
+                      "current_valuation": 163281,
+                      "return_rate": -14.6529,
+                      "dividend_return_rate": -12.3095
                   }
               ]
           },
@@ -68,10 +68,10 @@ const fallbackData = {
               "policy_number": "000038258569318",
               "name": "帳戶2",
               "initial_amount": 1000000,
-              "current_balance": 927448,
+              "current_balance": 923566,
               "total_deductions": 12553,
               "total_dividends": 22410,
-              "valuation_date": "2026-12-11",
+              "valuation_date": "2026-12-14",
               "basic_sum_insured": 1400000,
               "life_death_benefit": 1377590,
               "start_date": "2026-06-30",
@@ -83,12 +83,12 @@ const fallbackData = {
                       "units": 148753.465721,
                       "avg_price": 6.6399,
                       "avg_dividend_cost": 6.4883,
-                      "latest_price": 6.2348,
-                      "price_date": "2026-12-09",
+                      "latest_price": 6.2087,
+                      "price_date": "2026-12-14",
                       "cost_amount": 987708,
-                      "current_valuation": 927448,
-                      "return_rate": -6.1010,
-                      "dividend_return_rate": -3.9070
+                      "current_valuation": 923566,
+                      "return_rate": -6.4940,
+                      "dividend_return_rate": -4.3093
                   }
               ]
           },
@@ -97,10 +97,10 @@ const fallbackData = {
               "policy_number": "000038480696318",
               "name": "帳戶3",
               "initial_amount": 500000,
-              "current_balance": 478569,
+              "current_balance": 469068,
               "total_deductions": 5525,
               "total_dividends": 8680,
-              "valuation_date": "2026-12-11",
+              "valuation_date": "2026-12-14",
               "basic_sum_insured": 700000,
               "life_death_benefit": 691320,
               "start_date": "2026-08-10",
@@ -112,22 +112,22 @@ const fallbackData = {
                       "units": 50007.258432,
                       "avg_price": 9.8900,
                       "avg_dividend_cost": 9.7164,
-                      "latest_price": 9.5700,
-                      "price_date": "2026-12-09",
+                      "latest_price": 9.3800,
+                      "price_date": "2026-12-14",
                       "cost_amount": 494572,
-                      "current_valuation": 478569,
-                      "return_rate": -3.2356,
-                      "dividend_return_rate": -1.5067
+                      "current_valuation": 469068,
+                      "return_rate": -5.1568,
+                      "dividend_return_rate": -3.4622
                   }
               ]
           }
       ],
       "total_initial_amount": 3500000,
-      "total_current_valuation": 3174590,
+      "total_current_valuation": 3147563,
       "total_deductions": 46400,
       "total_dividends": 103510,
       "total_life_death_benefit": 4796490,
-      "last_updated": "2026-12-14T14:40:00+08:00"
+      "last_updated": "2026-12-15T21:30:00+08:00"
   },
   transactions: [
     { id: "FEE-6318-20261211-01", date: "2026-12-11", account_id: "6318", type: "扣款", target_name: "保單管理費/行政管理費", units: "-", price: "-", total_amount: 100 },
