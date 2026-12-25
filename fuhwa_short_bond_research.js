@@ -1,5 +1,5 @@
 /**
- * Nomura Global Financial Income Fund - Research Page Script
+ * Fuhwa Global Short-Term Income Fund (TWD) - BNTFH004 Research Page Script
  */
 
 let fundData = null;
@@ -16,24 +16,28 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 async function loadFundDetails() {
   try {
-    const res = await fetch('data/nomura_fin_details.json');
+    const res = await fetch('data/fuhwa_short_details.json');
     if (res.ok) {
       fundData = await res.json();
     }
   } catch (err) {
-    console.error('Failed to load nomura_fin_details.json');
+    console.error('Failed to load fuhwa_short_details.json');
   }
 }
 
 function renderQuickMetrics() {
   if (!fundData) return;
-  const latestNav = fundData.latest_nav || 6.9128;
-  const subPrice = fundData.subscription_price || 7.1000;
+  const latestNav = fundData.latest_nav || 13.4546;
+  const subPrice = fundData.subscription_price || 13.3237;
   const diff = latestNav - subPrice;
   const diffPct = ((diff / subPrice) * 100).toFixed(2);
 
   document.getElementById('quickLatestNav').textContent = `NT$ ${latestNav.toFixed(4)}`;
   document.getElementById('quickSubPrice').textContent = `NT$ ${subPrice.toFixed(4)}`;
+  const dateEl = document.getElementById('quickLatestDate');
+  if (dateEl && fundData.latest_nav_date) {
+    dateEl.textContent = `計算日期: ${fundData.latest_nav_date.replace(/-/g, '/')}`;
+  }
 
   const capDiffEl = document.getElementById('quickCapitalDiff');
   const capPctEl = document.getElementById('quickCapitalPct');
@@ -42,12 +46,12 @@ function renderQuickMetrics() {
     capDiffEl.textContent = `+NT$ ${diff.toFixed(4)}`;
     capDiffEl.className = 'metric-value text-emerald';
     capPctEl.className = 'metric-sub text-emerald';
-    capPctEl.innerHTML = `<i class="fa-solid fa-arrow-trend-up"></i> +${diffPct}% 資本溢價`;
+    capPctEl.innerHTML = `<i class="fa-solid fa-arrow-trend-up"></i> +${diffPct}% 升息潮逆勢抗跌走升`;
   } else {
     capDiffEl.textContent = `-NT$ ${Math.abs(diff).toFixed(4)}`;
     capDiffEl.className = 'metric-value text-rose';
     capPctEl.className = 'metric-sub text-rose';
-    capPctEl.innerHTML = `<i class="fa-solid fa-arrow-trend-down"></i> ${diffPct}% 資本價差 (未加回配息)`;
+    capPctEl.innerHTML = `<i class="fa-solid fa-arrow-trend-down"></i> ${diffPct}% 淨值變動`;
   }
 }
 
@@ -56,7 +60,7 @@ function render30DayChartAndTable() {
   const nav30Data = fundData.nav_30_days || [];
   const labels = nav30Data.map(item => item.date.substring(5)).reverse();
   const navValues = nav30Data.map(item => item.nav).reverse();
-  const subPrice = fundData.subscription_price || 7.1000;
+  const subPrice = fundData.subscription_price || 13.3237;
   const subPriceLine = labels.map(() => subPrice);
 
   // Render Line Chart
@@ -79,7 +83,7 @@ function render30DayChartAndTable() {
             pointBackgroundColor: '#0d9488'
           },
           {
-            label: `對照基準單價 ($${subPrice})`,
+            label: `波段基準價 ($${subPrice})`,
             data: subPriceLine,
             borderColor: '#d97706',
             borderWidth: 2,

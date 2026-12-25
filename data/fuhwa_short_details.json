@@ -1,0 +1,194 @@
+{
+  "fund_code": "BNTFH004",
+  "fund_name": "復華全球短期收益基金-新臺幣 (安達保單代碼: BNTFH004 / 投信代碼: FHI011)",
+  "isin": "TW000T2263Y9",
+  "currency": "TWD",
+  "risk_level": "RR2",
+  "inception_date": "2014-01-16",
+  "dividend_frequency": "累積型 (不配息，自動再投資滾利)",
+  "latest_dividend_per_unit": 0.0,
+  "latest_nav": 13.4546,
+  "latest_nav_date": "2026-12-23",
+  "subscription_price": 13.3237,
+  "subscription_date": "2026-11-02",
+  "duration_range": "1 ~ 3 年 (契約規範)",
+  "fee_note": "經理費 0.60% + 保管費 0.14% (實扣總費用率 0.76% ~ 0.83%)",
+  "custodian_bank": "上海商業儲蓄銀行",
+  "nav_30_days": [
+    { "date": "2026/12/23", "nav": 13.4546, "change": -0.0066 },
+    { "date": "2026/12/22", "nav": 13.4612, "change": 0.0267 },
+    { "date": "2026/12/21", "nav": 13.4345, "change": -0.0234 },
+    { "date": "2026/12/18", "nav": 13.4579, "change": -0.0063 },
+    { "date": "2026/12/17", "nav": 13.4642, "change": -0.0104 },
+    { "date": "2026/12/16", "nav": 13.4746, "change": -0.0208 },
+    { "date": "2026/12/15", "nav": 13.4954, "change": 0.0314 },
+    { "date": "2026/12/14", "nav": 13.4640, "change": -0.0165 },
+    { "date": "2026/12/11", "nav": 13.4805, "change": 0.0359 },
+    { "date": "2026/12/10", "nav": 13.4446, "change": -0.0003 },
+    { "date": "2026/12/09", "nav": 13.4449, "change": 0.0247 },
+    { "date": "2026/12/08", "nav": 13.4202, "change": 0.0056 },
+    { "date": "2026/12/07", "nav": 13.4146, "change": 0.0009 },
+    { "date": "2026/12/04", "nav": 13.4137, "change": 0.0276 },
+    { "date": "2026/12/03", "nav": 13.3861, "change": -0.0185 },
+    { "date": "2026/12/02", "nav": 13.4046, "change": 0.0049 },
+    { "date": "2026/12/01", "nav": 13.3997, "change": -0.0269 },
+    { "date": "2026/11/30", "nav": 13.4266, "change": -0.0069 },
+    { "date": "2026/11/27", "nav": 13.4335, "change": -0.0706 },
+    { "date": "2026/11/25", "nav": 13.5041, "change": 0.0759 },
+    { "date": "2026/11/24", "nav": 13.4282, "change": 0.0170 },
+    { "date": "2026/11/23", "nav": 13.4112, "change": -0.0054 },
+    { "date": "2026/11/20", "nav": 13.4166, "change": 0.0185 },
+    { "date": "2026/11/19", "nav": 13.3981, "change": 0.0025 },
+    { "date": "2026/11/18", "nav": 13.3956, "change": 0.0384 },
+    { "date": "2026/11/17", "nav": 13.3572, "change": -0.0069 },
+    { "date": "2026/11/16", "nav": 13.3641, "change": 0.0167 },
+    { "date": "2026/11/13", "nav": 13.3474, "change": -0.0284 },
+    { "date": "2026/11/12", "nav": 13.3758, "change": -0.0321 },
+    { "date": "2026/11/11", "nav": 13.4079, "change": -0.0038 },
+    { "date": "2026/11/10", "nav": 13.4117, "change": -0.0441 },
+    { "date": "2026/11/09", "nav": 13.4558, "change": 0.0384 },
+    { "date": "2026/11/06", "nav": 13.4174, "change": -0.0431 },
+    { "date": "2026/11/05", "nav": 13.4605, "change": 0.0428 },
+    { "date": "2026/11/04", "nav": 13.4177, "change": 0.0407 },
+    { "date": "2026/11/03", "nav": 13.3770, "change": 0.0533 },
+    { "date": "2026/11/02", "nav": 13.3237, "change": 0.0 }
+  ],
+  "yearly_nav_summary": [
+    {
+      "year": "2022 (極端升息壓力測試)",
+      "nav_range": "全年僅小跌 -2.01%",
+      "dividend_note": "累積型 (不配息)",
+      "description": "美國暴力升息 17 碼、中長債重挫 15%~20%+ 之際，因存續期嚴格鎖定 1~3 年，展現極致抗跌能力"
+    },
+    {
+      "year": "2024 - 2025",
+      "nav_range": "穩步緩升 (低波動)",
+      "dividend_note": "累積型 (不配息)",
+      "description": "6M~10Y 全期間維持正 Sharpe 與正 Alpha，年化標準差僅 3.07%~4.20%，中長期 Beta 僅 0.27~0.42"
+    },
+    {
+      "year": "2026 (至今)",
+      "nav_range": "13.3237 - 13.5041 元",
+      "dividend_note": "YTD +2.35% ~ +2.56%",
+      "description": "面對 12 月 Fed/ECB/BOJ 同步升息與 10 年期美債重返 5.03%，12 月單月仍逆勢上漲 +0.41%，正式拍板為安達保單未來 6 個月抗升息防禦停泊首選"
+    }
+  ],
+  "top_holdings": [
+    {
+      "rank": 1,
+      "name": "美國國庫債券 (US Treasury T 4 3/4 09/30/28)",
+      "type": "美國主權短債",
+      "country": "美國",
+      "weight": "10.24%"
+    },
+    {
+      "rank": 2,
+      "name": "澳洲聯邦銀行 (CBAAU 3.61 09/12/34)",
+      "type": "投資級銀行債",
+      "country": "澳洲",
+      "weight": "5.78%"
+    },
+    {
+      "rank": 3,
+      "name": "澳盛銀行集團控股 (ANZ 2.57 11/25/35)",
+      "type": "投資級銀行債",
+      "country": "澳洲",
+      "weight": "5.37%"
+    },
+    {
+      "rank": 4,
+      "name": "摩根士丹利 (Morgan Stanley 4.788 05/10/30)",
+      "type": "投資級金融債",
+      "country": "美國",
+      "weight": "5.36%"
+    },
+    {
+      "rank": 5,
+      "name": "福特汽車信用 (Ford Motor Credit 4 11/13/30)",
+      "type": "企業短中期債",
+      "country": "美國",
+      "weight": "5.02%"
+    },
+    {
+      "rank": 6,
+      "name": "澳洲國民銀行 (NAB 3.933 08/02/34)",
+      "type": "投資級銀行債",
+      "country": "澳洲",
+      "weight": "5.00%"
+    },
+    {
+      "rank": 7,
+      "name": "西太平洋銀行 (Westpac 2.668 11/15/35)",
+      "type": "投資級銀行債",
+      "country": "澳洲",
+      "weight": "4.83%"
+    },
+    {
+      "rank": 8,
+      "name": "現代資本美國 (Hyundai Capital America 5.4 06/24/31)",
+      "type": "投資級企業債",
+      "country": "美國/韓國",
+      "weight": "4.30%"
+    },
+    {
+      "rank": 9,
+      "name": "達美航空 (Delta Air Lines 5 1/4 07/10/30)",
+      "type": "企業短中期債",
+      "country": "美國",
+      "weight": "4.30%"
+    },
+    {
+      "rank": 10,
+      "name": "iShares 安碩美元超短債 UCITS ETF",
+      "type": "美元超短債 ETF",
+      "country": "美國/全球",
+      "weight": "4.10%"
+    }
+  ],
+  "regions": [
+    {
+      "region": "美國 (United States)",
+      "flag": "🇺🇸",
+      "weight": "48.0%",
+      "desc": "美國國庫短債、摩根士丹利等大型投資級企業債及美元超短債 ETF"
+    },
+    {
+      "region": "澳洲 (Australia)",
+      "flag": "🇦🇺",
+      "weight": "26.0%",
+      "desc": "澳洲四大系統性重要銀行（CBA、ANZ、NAB、Westpac）高信評債券"
+    },
+    {
+      "region": "歐洲與亞太成熟市場 (Europe & APAC)",
+      "flag": "🌏",
+      "weight": "16.0%",
+      "desc": "成熟國家優質金融與企業短天期投資級債"
+    },
+    {
+      "region": "現金及高流動性超短天期部位",
+      "flag": "💵",
+      "weight": "10.0%",
+      "desc": "維持極高流動性與防禦緩衝，降低利率上升衝擊"
+    }
+  ],
+  "asset_allocation": [
+    {
+      "category": "全球短天期投資級公司債／銀行債 (1~3Y IG Bonds)",
+      "icon": "fa-building-columns",
+      "weight": "75.0%",
+      "desc": "聚焦高信評金融機構與大型跨國企業短天期債券，息收穩健、利率敏感度低"
+    },
+    {
+      "category": "美國國庫短債與超短債 ETF (US Treasury & Ultrashort)",
+      "icon": "fa-shield-halved",
+      "weight": "15.0%",
+      "desc": "鎖定 4.8%+ 美元短端無風險利率護城河，對抗長債殖利率突破 5% 震盪"
+    },
+    {
+      "category": "現金與貨幣市場工具 (Cash & Equivalents)",
+      "icon": "fa-coins",
+      "weight": "10.0%",
+      "desc": "隨時應對贖回與再平衡需求，零本金侵蝕配息壓力"
+    }
+  ]
+}
